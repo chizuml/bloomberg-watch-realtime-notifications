@@ -27,10 +27,10 @@ if not NTFY_TOPIC:
     sys.exit("Set the NTFY_TOPIC environment variable / GitHub secret.")
 NTFY_SERVER = "https://ntfy.sh"
 
-# An item alerts only if it matches ALL groups (any term within a group).
+# An item alerts only if it matches ALL groups (one term within each group defined with brackets).
 TERM_GROUPS = [
     [r"spacex", r"starbase", r"starmind", r"\bspcx\b", r"musk"],
-    [r"bloom energy", r"\bbloom\b", r"\bBE\b", r"fuel cell"],
+    [r"data center", r"\bbloom\b", r"\bBE\b", r"fuel cell"],
 ]
 
 BLOOMBERG_FEEDS = [
